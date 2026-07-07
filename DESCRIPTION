@@ -1,0 +1,14 @@
+Package: sthWHOReproducibility
+Title: Reproducibility Code for Soil-Transmitted Helminth Survey Design Simulations
+Version: 0.1.0
+Authors@R: person("Claudio", "Fronteras", role = c("aut", "cre"))
+Description: Public code and derived outputs for reproducing simulation summaries and figures from a soil-transmitted helminth survey design analysis. Restricted source data are not redistributed.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.0)
+Imports:
+    dplyr,
+    ggplot2,
+    tidyr,
+    readr
