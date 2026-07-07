@@ -9,6 +9,9 @@ Depends:
     R (>= 4.0)
 Imports:
     dplyr,
+    ggpubr,
     ggplot2,
+    mgcv,
     tidyr,
-    readr
+    readr,
+    scales
