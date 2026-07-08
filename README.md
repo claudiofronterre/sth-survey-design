@@ -2,6 +2,15 @@
 
 This repository contains public code and derived outputs for reproducing the decision efficiency analysis (DEA) figure from the soil-transmitted helminth survey design analysis.
 
+## Associated Article
+
+This repository accompanies:
+
+> **ARTICLE TITLE PLACEHOLDER**  
+> Authors: **AUTHOR LIST PLACEHOLDER**  
+> Journal/preprint: **JOURNAL OR PREPRINT SERVER PLACEHOLDER**  
+> DOI/link: **ARTICLE DOI OR URL PLACEHOLDER**
+
 The original survey, school, geospatial, and treatment coverage inputs are not redistributed because they are owned by third parties and require permission from the data providers. The repository therefore supports two reproducibility levels:
 
 1. Recreate `figures/dea.pdf` from aggregated public outputs in `data/derived_public/`.
