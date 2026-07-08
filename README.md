@@ -1,6 +1,6 @@
 # STH Survey Design Reproducibility Code
 
-This repository contains public code and derived outputs for reproducing the decision efficiency analysis (DEA) figure from the soil-transmitted helminth survey design analysis.
+This repository contains public code and derived outputs for reproducing the analyses reported in the article below.
 
 ## Associated Article
 
